@@ -1,0 +1,22 @@
+@import url(https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap);
+
+/*:root {
+  --color-bg: #0f172a;
+  --color-bg-secondary: #1e293b;
+  --color-text: #f1f5f9;
+  --color-text-secondary: #94a3b8;
+  --color-accent: #3b82f6;
+  --color-accent-hover: #2563eb;
+  --color-border: #334155;
+  --font-family: 'Manrope', sans-serif;
+  background-color: rgba(13, 12, 14, 0.95);
+}
+
+
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 50px;
+    border-radius: 25px;
+    
+}
